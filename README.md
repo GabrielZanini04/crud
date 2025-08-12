@@ -47,7 +47,7 @@ CREATE TABLE usuarios (
 ```bash
 Copiar
 Editar
-git clone https://github.com/seu-usuario/crud.git
+git clone https://github.com/GabrielZanini04/crud.git
 cd crud
 ```
 2️. **Configurar o banco de dados**
